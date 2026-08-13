@@ -1,0 +1,42 @@
+body{
+    background-color: black;
+   overflow: hidden;
+   margin: 0;
+  padding: 20px;
+}
+#gato {
+  width: 250px;
+  position: absolute;
+  top: 100px;
+  left: 300px; /* Posiciona o gato ao lado dos botões */
+  transition: all 0.2s ease; /* Deixa o movimento suave */
+}   
+.container-botoes {
+  display: flex;
+  flex-direction: column; /* Empilha os botões verticalmente */
+  align-items: flex-start; /* Mantém os botões no canto esquerdo */
+  gap: 10px;               /* Espaçamento uniforme entre os botões */
+  width: fit-content;
+}
+button{
+   padding: 8px 18px;
+  cursor: pointer;
+}
+
+.bolinha {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: red; /* Cor da bola */
+    border-radius: 50%;     /* Deixa redonda */
+    transition: left 0.5s linear; /* Controla a velocidade do tiro */
+    z-index: 10;
+}
+.inimigo {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: yellow; /* Cor do inimigo */
+    border-radius: 5px;
+    z-index: 5;
+}
